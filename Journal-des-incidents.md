@@ -1,12 +1,22 @@
-cat << 'EOF' > Journal-des-incidents.md
 # Journal des incidents
 
-Ce journal retrace les incidents rencontrés sur le projet : constat, commandes utilisées et correction.
+## CI
 
-## Incident #1 — Clonage avec variable d'organisation non définie
+Correction du vérificateur des commits dans les PR #26 et #27.
 
-* **Constat :** `git clone "https://github.com/$ORG/gestion-notes.git"` a échoué (`Repository not found`) car `$ORG` n'était pas renseignée dans la session Git Bash.
-* **Commandes utilisées :**
-  ```bash
-  rm -rf gestion-notes
-  git clone [https://github.com/keyce-b3-gestion-notes/gestion-notes.git](https://github.com/keyce-b3-gestion-notes/gestion-notes.git)
+## Documentation
+
+Restauration du guide CONTRIBUTING.md dans la PR #37.
+
+## Intégration
+
+Résolution des conflits des PR #30, #32, #34 et #38.
+
+## Validation du 1er décembre 2026
+
+- Neuf PR fusionnées.
+- 39 tests réussis.
+- Ruff sans erreur.
+- Build réussi.
+- Exports CSV et JSON fonctionnels.
+- Génération locale du site réussie.
