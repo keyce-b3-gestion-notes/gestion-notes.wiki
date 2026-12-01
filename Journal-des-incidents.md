@@ -20,3 +20,16 @@ Résolution des conflits des PR #30, #32, #34 et #38.
 - Build réussi.
 - Exports CSV et JSON fonctionnels.
 - Génération locale du site réussie.
+
+## Traçabilité des corrections
+
+- PR #19 : traitement des listes vides.
+- PR #28 : correction des ex aequo.
+- PR #26 et #27 : correction de la CI.
+- PR #37 : restauration du guide de contribution.
+- PR #30, #32, #34 et #38 : résolution des conflits.
+- PR #39 : correction du workflow Pages, en attente de fusion.
+
+## Mesures préventives
+
+Tests de régression, commits atomiques, revues indépendantes, CI obligatoire et protection des branches.
